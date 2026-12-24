@@ -171,7 +171,15 @@ Explore hourly bike rental predictions, 24-hour demand forecasts, interactive an
 ## 📸 Dashboard Preview
 
 The application provides an interactive dashboard for predicting and analyzing bike rental demand.
+### Forecast Overview
+![Forecast Overview](<img width="1887" height="1025" alt="Screenshot 2026-12-24 175557" src="https://github.com/user-attachments/assets/da7a7094-9c5f-4a6c-86e9-4f6897c7ccdc" />
+)
 
+### Demand Analytics
+![Demand Analytics](screenshots/analytics.png)
+
+### Model Information
+![Model Information](screenshots/model_info.png)
 
 
 \## Future Improvements
