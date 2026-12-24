@@ -160,7 +160,19 @@ streamlit run app.py
 
 ```
 
+## 🚀 Live Demo
 
+Try the deployed Bike Rental Demand Prediction application:
+
+🔗 **[Open Live Dashboard](https://bike-rental-demand-prediction-cqrtangmkqsa8zqutxkwdu.streamlit.app/)**
+
+Explore hourly bike rental predictions, 24-hour demand forecasts, interactive analytics, and model performance.
+
+## 📸 Dashboard Preview
+
+The application provides an interactive dashboard for predicting and analyzing bike rental demand.
+
+*(Add your Streamlit dashboard screenshots here.)*
 
 \## Future Improvements
 
