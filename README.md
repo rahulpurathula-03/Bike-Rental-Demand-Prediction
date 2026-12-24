@@ -172,7 +172,7 @@ Explore hourly bike rental predictions, 24-hour demand forecasts, interactive an
 
 The application provides an interactive dashboard for predicting and analyzing bike rental demand.
 
-*(Add your Streamlit dashboard screenshots here.)*
+
 
 \## Future Improvements
 
