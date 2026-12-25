@@ -195,5 +195,5 @@ The application provides an interactive dashboard for predicting and analyzing b
 
 \## Author
 
-Machine Learning Project – Bike Rental Demand Prediction
+Data Science and Machine Learning Project – Bike Rental Demand Prediction
 
