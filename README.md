@@ -175,10 +175,10 @@ The application provides an interactive dashboard for predicting and analyzing b
 ![Forecast Overview](https://github.com/rahulpurathula-03/Bike-Rental-Demand-Prediction/commit/e154ea487728473b8da0f9a43d70fe671e30dcde)
 
 ### Demand Analytics
-![Demand Analytics](Screenshot 2026-12-24 175557.png)
+![Demand Analytics](https://github.com/rahulpurathula-03/Bike-Rental-Demand-Prediction/commit/e154ea487728473b8da0f9a43d70fe671e30dcde)
 
 ### Model Information
-![Model Information](screenshots/model_info.png)
+![Model Information]([screenshots/model_info.png](https://github.com/rahulpurathula-03/Bike-Rental-Demand-Prediction/commit/e154ea487728473b8da0f9a43d70fe671e30dcde))
 
 
 \## Future Improvements
